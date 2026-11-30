@@ -16,7 +16,8 @@ payload:
   - DOMAIN-WILDCARD,DC._msDCS.*.*
   - DOMAIN-WILDCARD,GC._msDCS.*.*
   - DOMAIN-SUFFIX,router.asus.com
-
+  - DOMAIN-SUFFIX,ta.102011.xyz
+  
   # =========================================
   # 国内 NTP 授时服务
   # =========================================
