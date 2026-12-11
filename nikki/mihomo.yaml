@@ -18,7 +18,7 @@ rule-anchor:
   SG: &SG "(?=.*(新加坡|坡|狮城|SG|Singapore))^((?!(港|台|日|韩|ZJ|中转|落地|SS|CF|ED|JC)).)*$"
   US: &US "(?=.*(美|US|圣何塞|洛杉矶|SJ|LA|(?i)States|America))^((?!(港|台|日|韩|新|中转|落地|SS|CF|ED|JC)).)*$"
   KR: &KR "(?=.*(韩|KR|首尔|春川|(?i)Korea))^((?!(港|台|日|新|美|中转|落地|SS|CF|ED|JC)).)*$"
-  SEA: &SEA "(?=.*(菲律宾|印度尼西亚|马来西亚|印尼|巴淡岛|巴淡|古来|PH|ID|(?i)Philippines|Indonesia|Malaysia|Batam|Kulai))^((?!(港|台|日|韩|新|美|中转|落地|SS|CF|ED|JC)).)*$"
+  SEA: &SEA "(?=.*(菲律宾|印度尼西亚|马来西亚|印尼|巴淡岛|巴淡|古来|PH|ID|MY|(?i)Philippines|Indonesia|Malaysia|Batam|Kulai))^((?!(港|台|日|韩|新|美|中转|落地|SS|CF|ED|JC)).)*$"
   Relay: &Relay "(?=.*(?i)(中转))^(?!.*(JC|落地|SS)).*$"
   Landing: &Landing "(?=.*(?i)(落地))^(?!.*(CF|ED|JC|中转)).*$"
   Exclude: &Exclude "^((?!(官网|剩余|流量|套餐|订阅|到期时间|直连|GB|Expire Date|Traffic|ExpireDate|中转|落地|SS|CF|ED|JC)).)*$"
