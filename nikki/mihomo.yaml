@@ -1,7 +1,7 @@
 # 必读！！！
 # mihomo当前版本理论上较完美的分流准确同时防泄露专业版本（nikki，openclash等官方内核的都可以跑），如果用不明白，建议使用config.yaml
 # 因为DNS流程较多，尽可能用本地搭建DNS开启乐观缓存。
-# 因为配置里开启了绕过大陆，google商店会无法更新，可以尝试把 "+.googleapis.cn"  "+.xn--ngstr-lra8j.com" 两个域名后缀指定走国外DNS，同时rules里添加走代理，理论上可以解决，或者关闭绕过大陆。
+# 已将 rule-set:custom_proxy 置于 nameserver-policy 顶部；在 custom_proxy.yaml 中添加 "+.googleapis.cn" 与 "+.xn--ngstr-lra8j.com" 后即可解决 Google Play 下载问题。
 
 rule-anchor:
   P: &P {type: http, interval: 86400, health-check: {enable: true, url: 'https://www.gstatic.com/generate_204', interval: 300}, exclude-filter: "官网|剩余|流量|套餐|订阅|直连|到期时间|Expire Date|Traffic|ExpireDate", proxy: 直连}
@@ -118,6 +118,8 @@ dns:
     - https://dns.alidns.com/dns-query#disable-qtype-65=true
     - https://doh.pub/dns-query#disable-qtype-65=true
   nameserver-policy:
+    "rule-set:custom_proxy":
+      - https://8.8.8.8/dns-query#默认代理&disable-qtype-65=true
     "rule-set:cn_domain,private_domain,fakeipfilter_cn,games_cn,microsoftcn_domain,applecn_domain":
       - https://dns.alidns.com/dns-query#disable-qtype-65=true
       - https://doh.pub/dns-query#disable-qtype-65=true
