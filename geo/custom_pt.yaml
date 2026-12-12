@@ -1,108 +1,36 @@
-# 文件名：custom_pt.yaml
+# 文件名：custom_proxy.yaml
 payload:
   # =========================================
-  # 1. 顶级国际大站与外站 (Global)
+  # 1. 个人与特定资源站点
   # =========================================
-  - DOMAIN-SUFFIX,hdbits.org
-  - DOMAIN-SUFFIX,passthepopcorn.me
-  - DOMAIN-SUFFIX,broadcasthe.net
-  - DOMAIN-SUFFIX,blutopia.cc
-  - DOMAIN-SUFFIX,beyond-hd.me
-  - DOMAIN-SUFFIX,bibliotik.me
-  - DOMAIN-SUFFIX,cinemaz.to
-  - DOMAIN-SUFFIX,exoticaz.to
-  - DOMAIN-SUFFIX,avistaz.to
-  - DOMAIN-SUFFIX,iptorrents.com
-  - DOMAIN-SUFFIX,torrentleech.org
-  - DOMAIN-SUFFIX,jpopsuki.eu
-  - DOMAIN-SUFFIX,myanonamouse.net
-  - DOMAIN-SUFFIX,morethantv.me
-  - DOMAIN-SUFFIX,filelist.io
-  - DOMAIN-SUFFIX,ianon.app
-  - DOMAIN-SUFFIX,jptv.club
-  - DOMAIN-SUFFIX,piggo.me
+  - DOMAIN-SUFFIX,dewx.top
+  - DOMAIN-SUFFIX,hjd2048.com
+  - DOMAIN-SUFFIX,joeyblog.net
+  - DOMAIN-SUFFIX,qichiyu.com
+  - DOMAIN-SUFFIX,v2rayssr.com
+  - DOMAIN-SUFFIX,shlii.io
 
   # =========================================
-  # 2. 国内顶级与老牌大站 (CN Tier 1)
+  # 2. 国际开发与基础设施服务
   # =========================================
-  - DOMAIN-SUFFIX,m-team.cc
-  - DOMAIN-SUFFIX,m-team.io
-  - DOMAIN-SUFFIX,chdbits.co
-  - DOMAIN-SUFFIX,hdchina.org
-  - DOMAIN-SUFFIX,hdsky.me
-  - DOMAIN-SUFFIX,totheglory.im
-  - DOMAIN-SUFFIX,ourbits.club
-  - DOMAIN-SUFFIX,pterclub.com
-  - DOMAIN-SUFFIX,pter.club
-  - DOMAIN-SUFFIX,u2.dmhy.org
-  - DOMAIN-SUFFIX,keepfrds.com
-  - DOMAIN-SUFFIX,hddolby.com
-  - DOMAIN-SUFFIX,hdhome.org
-  - DOMAIN-SUFFIX,lemonhd.club
-  - DOMAIN-SUFFIX,lemonhd.org
-  - DOMAIN-SUFFIX,leaguehd.com
-  - DOMAIN-SUFFIX,ilovelemonhd.me
+  - DOMAIN-SUFFIX,docker.com
+  - DOMAIN-SUFFIX,googleusercontent.com
+  - DOMAIN-SUFFIX,dash.cloudflare.com
 
   # =========================================
-  # 3. 国内中坚与特色新站 (CN Tier 2 & Niche)
+  # 3. 防污染 DNS / DoH 服务器
   # =========================================
-  - DOMAIN-SUFFIX,audiences.me
-  - DOMAIN-SUFFIX,hdtime.org
-  - DOMAIN-SUFFIX,hdatmos.club
-  - DOMAIN-SUFFIX,hdcity.city
-  - DOMAIN-SUFFIX,hdcity.work
-  - DOMAIN-SUFFIX,hdfans.org
-  - DOMAIN-SUFFIX,hdmayi.com
-  - DOMAIN-SUFFIX,hdpt.xyz
-  - DOMAIN-SUFFIX,hdvideo.one
-  - DOMAIN-SUFFIX,ptsbao.club
-  - DOMAIN-SUFFIX,pttime.org
-  - DOMAIN-SUFFIX,pthome.net
-  - DOMAIN-SUFFIX,zhuque.in
-  - DOMAIN-SUFFIX,springsunday.net
-  - DOMAIN-SUFFIX,skyeysnow.com
-  - DOMAIN-SUFFIX,skyey2.com
-  - DOMAIN-SUFFIX,open.cd
-  - DOMAIN-SUFFIX,dicmusic.com
-  - DOMAIN-SUFFIX,dicmusic.club
-  - DOMAIN-SUFFIX,eastgame.org
-  - DOMAIN-SUFFIX,et8.org
-  - DOMAIN-SUFFIX,fsm.name
-  - DOMAIN-SUFFIX,greatposterwall.com
-  - DOMAIN-SUFFIX,hhanclub.top
-  - DOMAIN-SUFFIX,ilolicon.com
-  - DOMAIN-SUFFIX,leaves.red
-  - DOMAIN-SUFFIX,nicept.net
-  - DOMAIN-SUFFIX,pt.0ff.cc
-  - DOMAIN-SUFFIX,pt.hd4fans.org
-  - DOMAIN-SUFFIX,pt.soulvoice.club
-  - DOMAIN-SUFFIX,ptchina.org
-  - DOMAIN-SUFFIX,sharkpt.net
-  - DOMAIN-SUFFIX,ubits.club
-  - DOMAIN-SUFFIX,uhdbits.org
-  - DOMAIN-SUFFIX,carpt.net
-  - DOMAIN-SUFFIX,ccfbits.org
-  - DOMAIN-SUFFIX,nanyangpt.com
-  - DOMAIN-SUFFIX,bitpt.cn
-  - DOMAIN-SUFFIX,kamept.com
-  - DOMAIN-SUFFIX,hdarea.co
-  - DOMAIN-SUFFIX,hdarea.club
-  - DOMAIN-SUFFIX,joyhd.net
-  - DOMAIN-SUFFIX,hdkylin.com
-  - DOMAIN-SUFFIX,xloli.net
-  - DOMAIN-SUFFIX,invites.fun
+  - DOMAIN-SUFFIX,cloudflare-dns.com
+  - DOMAIN-SUFFIX,dns.google
+  - DOMAIN-SUFFIX,dns.quad9.net
+  - DOMAIN-SUFFIX,dns.umbrella.com
+  - DOMAIN-SUFFIX,doh.dns.sb
+  - DOMAIN-SUFFIX,doh.opendns.com
+  - DOMAIN-SUFFIX,dot.sb
+  - DOMAIN-SUFFIX,hk-hkg.doh.sb
 
   # =========================================
-  # 4. 高校教育网 PT (Edu Network)
+  # 4. Google Play 商店下载与更新（防绕过大陆失效）
   # =========================================
-  - DOMAIN-SUFFIX,byr.pt
-  - DOMAIN-SUFFIX,bt.byr.cn
-  - DOMAIN-SUFFIX,btschool.club
-  - DOMAIN-SUFFIX,hudbt.hust.edu.cn
-  - DOMAIN-SUFFIX,neu6.edu.cn
-  - DOMAIN-SUFFIX,npupt.com
-  - DOMAIN-SUFFIX,pt.nwsuaf6.edu.cn
-  - DOMAIN-SUFFIX,pt.sjtu.edu.cn
-  - DOMAIN-SUFFIX,pt.xauat.edu.cn
-  - DOMAIN-SUFFIX,tju.pt
-  - DOMAIN-SUFFIX,tjupt.org
+  - DOMAIN-SUFFIX,googleapis.cn
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
