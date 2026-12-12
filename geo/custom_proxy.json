@@ -19,7 +19,9 @@
         "doh.dns.sb",
         "doh.opendns.com",
         "dot.sb",
-        "hk-hkg.doh.sb"
+        "hk-hkg.doh.sb",
+        "googleapis.cn",
+        "xn--ngstr-lra8j.com"
       ]
     }
   ]
